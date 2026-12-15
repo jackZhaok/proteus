@@ -16,7 +16,7 @@ Keil 工程入口为 `程序/USER/KEY.uvprojx`。
 
 ## 编译与验证范围
 
-原工程标记为 Proteus 8.17。源码使用 Keil MDK-ARM 和 STM32 标准外设库。 源码和预编译 HEX 来自用户提供的工程包。
+原工程标记为 Proteus 8.17。已在本机启动仿真，封面显示手动灯组。源码使用 Keil MDK-ARM 和 STM32 标准外设库。 源码和预编译 HEX 来自用户提供的工程包。
 
 ## 项目来源
 
