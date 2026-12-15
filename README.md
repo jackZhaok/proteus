@@ -10,3 +10,9 @@
 - [STM32 蒸发器闭环控制](https://github.com/jackZhaok/proteus/tree/stm32-evaporator)
 - [STM32 温度报警器](https://github.com/jackZhaok/proteus/tree/stm32-temperature-alarm)
 - [宠物饮水缺水提醒](https://github.com/jackZhaok/proteus/tree/pet-water-shortage-alert)
+
+- [STM32 串口指令彩灯控制器](https://github.com/jackZhaok/proteus/tree/stm32-serial-color-lights)
+- [LED 点阵工程](https://github.com/jackZhaok/proteus/tree/led-dot-matrix)
+- [STM32 汽车黑匣子事件记录仪](https://github.com/jackZhaok/proteus/tree/stm32-car-black-box)
+- [51 单片机智能静音风扇无级调速](https://github.com/jackZhaok/proteus/tree/51-quiet-fan-pwm)
+- [宠物饮水缺水提醒](https://github.com/jackZhaok/proteus/tree/pet-water-shortage-alert)
