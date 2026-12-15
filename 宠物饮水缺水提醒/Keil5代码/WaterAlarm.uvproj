@@ -457,6 +457,16 @@
               <FileType>1</FileType>
               <FilePath>.\main.c</FilePath>
             </File>
+            <File>
+              <FileName>water_hal.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\water_hal.c</FilePath>
+            </File>
+            <File>
+              <FileName>water_hal.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\water_hal.h</FilePath>
+            </File>
           </Files>
         </Group>
       </Groups>
