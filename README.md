@@ -17,3 +17,5 @@
 - [51 单片机智能静音风扇无级调速](https://github.com/jackZhaok/proteus/tree/51-quiet-fan-pwm)
 - [宠物饮水缺水提醒](https://github.com/jackZhaok/proteus/tree/pet-water-shortage-alert)
 - [普中-单核-A2开发板仿真 V1.2](https://github.com/jackZhaok/proteus/tree/puzhong-a2-dev-board)
+
+- [音响放大器系统设计](https://github.com/jackZhaok/proteus/tree/audio-amplifier-system)
