@@ -1,21 +1,18 @@
-# Proteus 仿真项目
+# 无线数字温度传感器设计
 
-每个项目有独立分支。进入分支可查看电路、工程文件和运行说明。
+基于 STM32F103R6 和 Pt100 的温度采集、显示与超温保护仿真。包含 LCD1602 显示、继电器与蜂鸣器控制，以及 ASK 调制解调和串口数据演示。
 
-- [STM32 智能风扇](https://github.com/jackZhaok/proteus/tree/stm32-smart-fan)
-- [STM32 智能循迹避障小车](https://github.com/jackZhaok/proteus/tree/stm32-tracking-car)
-- [51 单片机智能交通信号灯](https://github.com/jackZhaok/proteus/tree/traffic-light)
-- [51 单片机直流电机 PWM 调速](https://github.com/jackZhaok/proteus/tree/motor-pwm)
-- [51 单片机恒电位仪](https://github.com/jackZhaok/proteus/tree/89c51-potentiostat)
-- [STM32 蒸发器闭环控制](https://github.com/jackZhaok/proteus/tree/stm32-evaporator)
-- [STM32 温度报警器](https://github.com/jackZhaok/proteus/tree/stm32-temperature-alarm)
-- [宠物饮水缺水提醒](https://github.com/jackZhaok/proteus/tree/pet-water-shortage-alert)
+![Proteus 仿真截图](cover.png)
 
-- [STM32 串口指令彩灯控制器](https://github.com/jackZhaok/proteus/tree/stm32-serial-color-lights)
-- [LED 点阵工程](https://github.com/jackZhaok/proteus/tree/led-dot-matrix)
-- [STM32 汽车黑匣子事件记录仪](https://github.com/jackZhaok/proteus/tree/stm32-car-black-box)
-- [51 单片机智能静音风扇无级调速](https://github.com/jackZhaok/proteus/tree/51-quiet-fan-pwm)
-- [宠物饮水缺水提醒](https://github.com/jackZhaok/proteus/tree/pet-water-shortage-alert)
-- [普中-单核-A2开发板仿真 V1.2](https://github.com/jackZhaok/proteus/tree/puzhong-a2-dev-board)
+## 文件
 
-- [音响放大器系统设计](https://github.com/jackZhaok/proteus/tree/audio-amplifier-system)
+- `仿真图/无线数字温度传感器设计.pdsprj` — Proteus 原理图
+- `源程序/Code(仿真)/USER/main.uvprojx` — Keil 工程
+- `源程序/Code(仿真)/OBJ/main.hex` — 仿真程序
+- `无线数字温度传感器设计.docx` — 设计报告
+
+## 打开仿真
+
+建议使用 Proteus 8.17。保持目录结构不变，打开原理图后运行仿真。如提示找不到程序文件，在 STM32F103R6 的 Program File 属性中选择上述 main.hex。
+
+通过 RT1 调节模拟温度，通过 RV1 或按键设置阈值。观察液晶、继电器及虚拟终端的状态。HC-12 接口和 ASK 电路用于通信等效演示，实际无线距离需使用硬件测量。
