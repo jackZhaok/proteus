@@ -19,3 +19,5 @@
 - [普中-单核-A2开发板仿真 V1.2](https://github.com/jackZhaok/proteus/tree/puzhong-a2-dev-board)
 
 - [音响放大器系统设计](https://github.com/jackZhaok/proteus/tree/audio-amplifier-system)
+
+- [无线数字温度传感器设计](https://github.com/jackZhaok/proteus/tree/stm32-wireless-digital-temperature-sensor)
